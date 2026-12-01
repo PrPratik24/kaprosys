@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { siteConfig } from "@/lib/site";
+import { assetPath } from "@/lib/asset-path";
 
 export function SiteFooter() {
   return (
@@ -10,7 +11,7 @@ export function SiteFooter() {
           <div className="mb-5 flex items-center gap-3">
             <span className="relative flex h-10 w-10 overflow-hidden rounded-md bg-white p-1">
               <Image
-                src="/images/logo.png"
+                src={assetPath("/images/logo.png")}
                 alt=""
                 width={40}
                 height={40}
