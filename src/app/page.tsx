@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { HeroSlideshow } from "@/components/hero-slideshow";
 import { Reveal } from "@/components/reveal";
 import { siteConfig } from "@/lib/site";
+import { assetPath } from "@/lib/asset-path";
 
 const reasons = [
   {
@@ -102,7 +103,7 @@ export default function HomePage() {
             <div className="relative">
               <div className="absolute -inset-4 -z-10 rounded-[2rem] bg-gradient-to-br from-wine/15 via-transparent to-teal/10" />
               <Image
-                src="/images/about.jpg"
+                src={assetPath("/images/about.jpg")}"
                 alt="Kaprosys team collaboration"
                 width={900}
                 height={700}
@@ -139,7 +140,7 @@ export default function HomePage() {
 
       <section className="relative isolate overflow-hidden">
         <Image
-          src="/images/future.jpg"
+          src={assetPath("/images/future.jpg")}"
           alt=""
           fill
           className="object-cover"
