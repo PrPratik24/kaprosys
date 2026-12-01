@@ -103,7 +103,7 @@ export default function HomePage() {
             <div className="relative">
               <div className="absolute -inset-4 -z-10 rounded-[2rem] bg-gradient-to-br from-wine/15 via-transparent to-teal/10" />
               <Image
-                src={assetPath("/images/about.jpg")}"
+                src={assetPath("/images/about.jpg")}
                 alt="Kaprosys team collaboration"
                 width={900}
                 height={700}
@@ -140,7 +140,7 @@ export default function HomePage() {
 
       <section className="relative isolate overflow-hidden">
         <Image
-          src={assetPath("/images/future.jpg")}"
+          src={assetPath("/images/future.jpg")}
           alt=""
           fill
           className="object-cover"
