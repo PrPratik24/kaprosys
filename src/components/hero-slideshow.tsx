@@ -2,11 +2,12 @@
 
 import { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
+import { assetPath } from "@/lib/asset-path";
 
 const slides = [
-  "/images/bg1.jpg",
-  "/images/bg2.jpg",
-  "/images/bg3.jpg",
+  assetPath("/images/bg1.jpg"),
+  assetPath("/images/bg2.jpg"),
+  assetPath("/images/bg3.jpg"),
 ];
 
 export function HeroSlideshow() {
