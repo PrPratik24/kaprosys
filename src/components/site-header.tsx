@@ -8,6 +8,7 @@ import { Menu, X, ChevronDown } from "lucide-react";
 import { siteConfig } from "@/lib/site";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
+import { assetPath } from "@/lib/asset-path";
 
 export function SiteHeader() {
   const pathname = usePathname();
@@ -40,7 +41,7 @@ export function SiteHeader() {
         <Link href="/" className="group flex items-center gap-3">
           <span className="relative flex h-11 w-11 overflow-hidden rounded-lg bg-white p-1 shadow-sm ring-1 ring-ink/8">
             <Image
-              src="/images/logo.png"
+              src={assetPath("/images/logo.png")}
               alt="Kaprosys Innovations logo"
               width={44}
               height={44}
