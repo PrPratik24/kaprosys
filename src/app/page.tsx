@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
@@ -5,8 +6,6 @@ import { Button } from "@/components/ui/button";
 import { HeroSlideshow } from "@/components/hero-slideshow";
 import { Reveal } from "@/components/reveal";
 import { siteConfig } from "@/lib/site";
-import { assetPath } from "@/lib/asset-path";
-import { assetPath } from "@/lib/asset-path";
 import { assetPath } from "@/lib/asset-path";
 
 const reasons = [
@@ -141,16 +140,13 @@ export default function HomePage() {
       </section>
 
       <section className="relative isolate overflow-hidden">
-<Image
-  src={assetPath(service.image)}
-  alt={service.title}
-  width={1600}
-  height={1060}
-  quality={90}
-  sizes="(max-width: 768px) 100vw, 50vw"
-  className="h-[300px] w-full object-cover md:h-[420px]"
-  priority={index === 0}
-/>
+        <Image
+          src={assetPath("/images/future.jpg")}
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover"
+        />
         <div className="absolute inset-0 bg-ink/75" />
         <div className="section-shell relative py-24 md:py-32">
           <Reveal>
