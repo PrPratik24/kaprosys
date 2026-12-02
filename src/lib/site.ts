@@ -106,7 +106,7 @@ export const siteConfig = {
       title: "AI & Future Tech",
       summary:
         "AI-driven automation, analytics, and intelligent business systems.",
-      image: "/images/ai.jpg",
+      image: "/images/a1.jpg",
       points: [
         "AI automation",
         "GenAI integration",
