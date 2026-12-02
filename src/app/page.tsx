@@ -6,6 +6,7 @@ import { HeroSlideshow } from "@/components/hero-slideshow";
 import { Reveal } from "@/components/reveal";
 import { siteConfig } from "@/lib/site";
 import { assetPath } from "@/lib/asset-path";
+import { assetPath } from "@/lib/asset-path";
 
 const reasons = [
   {
