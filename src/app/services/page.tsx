@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/reveal";
 import { siteConfig } from "@/lib/site";
+import { assetPath } from "@/lib/asset-path";
 
 export const metadata: Metadata = {
   title: "Services",
@@ -51,7 +52,7 @@ export default function ServicesPage() {
                 <div className={reverse ? "md:order-2" : undefined}>
                   <div className="overflow-hidden rounded-[1.5rem] bg-mist shadow-soft">
                     <Image
-                      src={service.image}
+                      src={assetPath(service.image)}
                       alt={service.title}
                       width={1600}
                       height={1060}
