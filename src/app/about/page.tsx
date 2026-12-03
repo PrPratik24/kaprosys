@@ -48,7 +48,7 @@ export default function AboutPage() {
         <Reveal>
           <div className="relative overflow-hidden rounded-[1.75rem]">
             <Image
-              src="/images/about.jpg"
+              src={assetPath("/images/about.jpg")}
               alt="Kaprosys Innovations workplace"
               width={1400}
               height={700}
